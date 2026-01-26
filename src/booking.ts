@@ -172,8 +172,11 @@ export class IRCTCBooking {
           { selector: 'a.search_btn.loginText', desc: 'loginText class' },
           { selector: 'a:has-text("LOGIN")', desc: 'text LOGIN' },
           { selector: 'button:has-text("LOGIN")', desc: 'button LOGIN' },
+          { selector: 'a:has-text("SIGN IN")', desc: 'text SIGN IN' },
+          { selector: 'button:has-text("SIGN IN")', desc: 'button SIGN IN' },
           { selector: 'a[href*="login"]', desc: 'href login' },
           { selector: 'text=LOGIN', desc: 'exact text' },
+          { selector: 'text=SIGN IN', desc: 'exact text SIGN IN' },
           { selector: '.search_btn', desc: 'search_btn class' },
           { selector: '[class*="login"]', desc: 'class contains login' },
           { selector: 'div.h_head_right a', desc: 'header right link' },
@@ -193,7 +196,7 @@ export class IRCTCBooking {
               
               console.log(`     Found element with text: "${text?.trim()}", visible: ${isVisible}`);
               
-              if (isVisible && (text?.toUpperCase().includes('LOGIN') || selector.includes('login'))) {
+              if (isVisible && (text?.toUpperCase().includes('LOGIN') || text?.toUpperCase().includes('SIGN IN') || selector.includes('login'))) {
                 await element.click();
                 loginClicked = true;
                 console.log(`   ✓ Login button clicked (${desc})`);
