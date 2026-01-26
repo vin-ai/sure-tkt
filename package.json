@@ -1,0 +1,43 @@
+{
+  "name": "sure-tkt",
+  "version": "1.0.0",
+  "description": "IRCTC Ticket booking automation with Tatkal support",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:display": "./run-with-display.sh",
+    "dev": "ts-node src/index.ts",
+    "book": "ts-node src/index.ts",
+    "test": "playwright test",
+    "test-browser": "node test-browser.js",
+    "verify": "./verify-setup.sh",
+    "install-browsers": "playwright install chromium",
+    "install-xvfb": "sudo apt-get update && sudo apt-get install -y xvfb"
+  },
+  "keywords": [
+    "irctc",
+    "automation",
+    "tatkal",
+    "ticket-booking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "openai": "^4.69.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/readline-sync": "^1.4.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

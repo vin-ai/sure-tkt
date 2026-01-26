@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env
+*.log
+test-results/
+playwright-report/
+playwright/.cache/
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+temp/
+

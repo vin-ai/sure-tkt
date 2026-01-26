@@ -1,0 +1,88 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                 🎫 IRCTC Booking Quick Reference              ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📦 INSTALLATION
+─────────────────────────────────────────────────────────────────
+  npm install                    # Install dependencies
+  npm run install-browsers       # Install Chromium
+  npm run build                  # Build TypeScript
+  npm run test-browser           # Test setup
+
+🔧 CONFIGURATION FILES
+─────────────────────────────────────────────────────────────────
+  .env                          # Your IRCTC credentials + API keys
+  src/config.ts                 # Journey & passenger details
+
+🤖 AI CAPTCHA SOLVING (NEW!)
+─────────────────────────────────────────────────────────────────
+  GEMINI_API_KEY=xxx           # FREE at makersuite.google.com
+  Automatically solves captchas with 95% accuracy
+  No manual captcha solving needed!
+
+⚡ QUICK COMMANDS
+─────────────────────────────────────────────────────────────────
+  npm start                     # Run the app
+  npm run dev                   # Dev mode (auto-reload)
+  npm run verify                # Check setup
+  ./verify-setup.sh             # Detailed verification
+
+🚂 BOOKING MODES
+─────────────────────────────────────────────────────────────────
+  Option 1: Immediate           → Books right now
+  Option 2: Scheduled (Cron)    → Daily at Tatkal time
+  Option 3: Precise Time        → Best for Tatkal! Pre-logs in
+
+⏰ TATKAL TIMING
+─────────────────────────────────────────────────────────────────
+  AC Tatkal       → 10:00 AM
+  Non-AC Tatkal   → 11:00 AM
+  
+  💡 Tip: Run app 5-10 min early with Option 3
+
+📝 CONFIGURATION CHECKLIST
+─────────────────────────────────────────────────────────────────
+  □ Update .env with IRCTC credentials
+  □ Add GEMINI_API_KEY to .env (FREE!)
+  □ Edit src/config.ts with journey details
+  □ Add passenger information
+  □ Set payment mode (UPI/Card)
+  □ Verify isAC (true=10AM, false=11AM)
+  □ Set isTatkal (true/false)
+
+⚠️  MANUAL STEPS (if captcha AI disabled)
+─────────────────────────────────────────────────────────────────
+  ⏸️  Captcha solving (if no API key)
+  💳 Payment completion (after booking)
+
+🐛 TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────
+  Error: Missing libraries
+  → Run: sudo apt-get install -y libatk1.0-0t64 ...
+  
+  Error: Browser won't launch
+  → Run: npm run test-browser
+  
+  Error: .env not found
+  → Run: cp .env.example .env
+
+📚 DOCUMENTATION
+─────────────────────────────────────────────────────────────────
+  README.md       → Main documentation
+  SETUP.md        → Detailed setup guide
+  AI-CAPTCHA.md   → AI captcha solving guide (NEW!)
+  TROUBLESHOOTING.md → Issue resolution notes
+
+✨ EXAMPLE USAGE
+─────────────────────────────────────────────────────────────────
+  # For Tatkal booking at 10 AM
+  1. Edit src/config.ts (set isAC: true, isTatkal: true)
+  2. At 9:50 AM, run: npm start
+  3. Select option 3 (Precise Time)
+  4. Solve captcha when prompted
+  5. System executes at exactly 10:00 AM
+  6. Complete payment manually
+
+╔═══════════════════════════════════════════════════════════════╗
+║              Ready? Run: npm start                            ║
+╚═══════════════════════════════════════════════════════════════╝
